@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakash Reddy | Full Stack Developer</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #f4f6f9;
+            --text-color: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--secondary-color);
+        }
+
+        /* Navigation */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Container & Layout */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 6rem 20px;
+            background-color: white;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+            color: #666;
+        }
+
+        .contact-badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: #eee;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: var(--text-color);
+        }
+
+        /* Cards (Projects, Education, Training) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .card h4 {
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            color: #555;
+        }
+
+        .card ul li {
+            margin-bottom: 8px;
+        }
+
+        /* Skills Section */
+        .skills-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .skill-tag {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#training">Training & Education</a>
+        </nav>
+    </header>
+
+    <!-- Hero / About Section -->
+    <main>
+        <section id="about" class="hero">
+            <div class="container">
+                <h1>P Prakash Reddy</h1>
+                <h2>Full Stack Developer (Python)</h2>
+                <p>Motivated Full Stack Developer with hands-on training in Python-based web development. Experienced in building real-time applications using communication protocols and modern frameworks. Passionate about delivering scalable and efficient software solutions.</p>
+                <div class="contact-badges">
+                    <span class="badge">📧 Prakashreddy2318@gmail.com</span>
+                    <span class="badge">📞 +91 9640169177</span>
+                    <!-- Add your LinkedIn or GitHub links here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-wrapper">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Full Stack Development</span>
+                    <span class="skill-tag">Frontend & Backend Integration</span>
+                    <span class="skill-tag">Real-Time Applications</span>
+                    <span class="skill-tag">Communication Protocols</span>
+                    <span class="skill-tag">Machine Learning Basics</span>
+                    <span class="skill-tag">Data Preprocessing</span>
+                    <span class="skill-tag">HTML / CSS / JavaScript</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" style="background-color: white;">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Real-Time Chat Application</h3>
+                        <h4>Mini Project</h4>
+                        <ul>
+                            <li>Developed a functional chat application with real-time messaging capabilities.</li>
+                            <li>Implemented communication protocols for reliable data transmission.</li>
+                            <li>Focused on performance optimization and user experience.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>Big Mart Sales Prediction</h3>
+                        <h4>Major Project</h4>
+                        <ul>
+                            <li>Built a machine learning model to predict sales for Big Mart retail outlets.</li>
+                            <li>Performed data preprocessing, feature engineering, and model evaluation.</li>
+                            <li>Applied regression techniques to generate accurate sales forecasts.</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h3>Restaurant Menu Card</h3>
+                        <h4>Frontend Project</h4>
+                        <ul>
+                            <li>Built a responsive restaurant menu web page with interactive UI components.</li>
+                            <li>Designed modern layouts using CSS styling and animations.</li>
+                            <li>Added JavaScript functionality for dynamic user interaction.</li>
+                            <li>Optimized for both desktop and mobile devices.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training & Education -->
+        <section id="training">
+            <div class="container">
+                <h2 class="section-title">Training & Education</h2>
+                <div class="grid">
+                    <!-- Training -->
+                    <div class="card">
+                        <h3>Full Stack Development with Python</h3>
+                        <h4>10000 Coders</h4>
+                        <ul>
+                            <li>Completed intensive training in Full Stack Development using Python.</li>
+                            <li>Built a real-time chat application as part of the training project.</li>
+                            <li>Implemented communication protocols and networking techniques.</li>
+                            <li>Gained practical exposure to frontend-backend integration.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="card">
+                        <h3>Education Credentials</h3>
+                        <h4>Academic Timeline</h4>
+                        <ul>
+                            <li><strong>B.Tech</strong> — Ellenki College of Engineering and Technology (Engineering Graduate)</li>
+                            <li><strong>Diploma</strong> — St. Mary's Engineering and Technology (Diploma in Engineering)</li>
+                            <li><strong>SSC</strong> — Vidya Bharati High School (Secondary School Certificate)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2026 P Prakash Reddy. All Rights Reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                <a href="mailto:Prakashreddy2318@gmail.com" style="color: #fff; text-decoration: underline;">Prakashreddy2318@gmail.com</a> | +91 9640169177
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
